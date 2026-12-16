@@ -1,0 +1,5 @@
+*.lock
+*.bak
+*.tmp
+__pycache__/
+*.pyc

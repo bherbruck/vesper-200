@@ -1,0 +1,80 @@
+﻿Parent,Component,Name,Per parent,Flight quantity,Native file
+B00,B14,Longeron,2,2,10 Structure\Parts\B14 Longeron.scprt
+B00,B10,Sled panel,10,10,10 Structure\B10 Sled panel.scasm
+B00,B15,End beam,2,2,10 Structure\Parts\B15 End beam.scprt
+B00,B13,Equipment deck,2,2,10 Structure\Parts\B13 Equipment deck.scprt
+B00,B16,Drive backing ring,4,4,10 Structure\Parts\B16 Drive backing ring.scprt
+B00,S21,Drive housing,4,4,30 Solar\Parts\S21 Drive housing.scprt
+B00,B17,Drive stud,16,16,10 Structure\Parts\B17 Drive stud.scprt
+B01,B00,Primary frame,1,1,10 Structure\B00 Primary frame.scasm
+B01,C01,Compute row,2,2,20 Compute\C01 Compute row.scasm
+B01,C53,Shield row,2,2,20 Compute\C53 Shield row.scasm
+B01,C40,Coolant trunk,4,4,20 Compute\Parts\C40 Coolant trunk.scprt
+B01,E00,End station,4,4,50 Services\E00 End station.scasm
+B01,T30,Root knuckle,2,2,40 Thermal\T30 Root knuckle.scasm
+B01,E20,Service equipment,1,1,50 Services\E20 Service equipment.scasm
+B10,B11,Deck panel,1,10,10 Structure\Parts\B11 Deck panel.scprt
+B10,B12,Potted insert,8,80,10 Structure\Parts\B12 Potted insert.scprt
+C00,C10,Cold plate,1,20,20 Compute\C10 Cold plate.scasm
+C00,C20,Accelerator cartridge,8,160,20 Compute\C20 Accelerator cartridge.scasm
+C00,C31,Power spine,1,20,20 Compute\Parts\C31 Power spine.scprt
+C00,C32,Fabric rail,2,40,20 Compute\Parts\C32 Fabric rail.scprt
+C00,C14,M6 captive screw,4,80,20 Compute\Parts\C14 M6 captive screw.scprt
+C01,C00,Inference sled,10,20,20 Compute\C00 Inference sled.scasm
+C10,C11,Channel plate,1,20,20 Compute\Parts\C11 Channel plate.scprt
+C10,C12,Braze cover,1,20,20 Compute\Parts\C12 Braze cover.scprt
+C10,C13,Fluid union,2,40,20 Compute\Parts\C13 Fluid union.scprt
+C20,C21,Inverted compute module,1,160,20 Compute\Parts\C21 Inverted compute module.scprt
+C20,C22,Retention bezel,1,160,20 Compute\Parts\C22 Retention bezel.scprt
+C20,C23,Fabric interposer,1,160,20 Compute\Parts\C23 Fabric interposer.scprt
+C20,C24,Optical bridge,1,160,20 Compute\Parts\C24 Optical bridge.scprt
+C52,C50,Debris hood,1,20,20 Compute\Parts\C50 Debris hood.scprt
+C52,C51,Shield stiffener,2,40,20 Compute\Parts\C51 Shield stiffener.scprt
+C53,C52,Sled cover,10,20,20 Compute\C52 Sled cover.scasm
+E00,E11,Pump and exchanger,1,4,50 Services\Parts\E11 Pump and exchanger.scprt
+E00,E10,Optical terminal,1,4,50 Services\E10 Optical terminal.scasm
+E10,E12,Terminal base,1,4,50 Services\Parts\E12 Terminal base.scprt
+E10,E13,Optical head,1,4,50 Services\Parts\E13 Optical head.scprt
+E10,E14,Aperture window,1,4,50 Services\Parts\E14 Aperture window.scprt
+E10,E15,Light trap,1,4,50 Services\Parts\E15 Light trap.scprt
+E20,E21,Battery module,4,4,50 Services\Parts\E21 Battery module.scprt
+E20,E23,Pack strap,8,8,50 Services\Parts\E23 Pack strap.scprt
+E20,E22,Power conditioning unit,4,4,50 Services\Parts\E22 Power conditioning unit.scprt
+E20,E30,Canted wheel,4,4,50 Services\E30 Canted wheel.scasm
+E20,E25,Flight computer,2,2,50 Services\Parts\E25 Flight computer.scprt
+E20,E26,Electric propulsion unit,2,2,50 Services\Parts\E26 Electric propulsion unit.scprt
+E20,E27,Insulator ring,2,2,50 Services\Parts\E27 Insulator ring.scprt
+E30,E28,Canted wheel mount,1,4,50 Services\Parts\E28 Canted wheel mount.scprt
+E30,E24,Momentum wheel,1,4,50 Services\Parts\E24 Momentum wheel.scprt
+L00,B01,Compute bus,1,1,10 Structure\B01 Compute bus.scasm
+L00,L20,Wing pack,4,0,60 Packaging\L20 Wing pack.scasm
+L00,L10,Folded bank,2,0,60 Packaging\L10 Folded bank.scasm
+L10,T20,Folding radiator leaf,10,20,40 Thermal\T20 Folding radiator leaf.scasm
+L10,T15,Hinge pin,9,20,40 Thermal\Parts\T15 Hinge pin.scprt
+L20,S20,Rotating yoke,1,4,30 Solar\S20 Rotating yoke.scasm
+L20,L11,Roll allocation,1,0,60 Packaging\Parts\L11 Roll allocation.scprt
+L20,S24,Tip batten,1,4,30 Solar\Parts\S24 Tip batten.scprt
+S00,S20,Rotating yoke,1,4,30 Solar\S20 Rotating yoke.scasm
+S00,S10,Rollout bay,8,32,30 Solar\S10 Rollout bay.scasm
+S00,S24,Tip batten,1,4,30 Solar\Parts\S24 Tip batten.scprt
+S10,S11,Blanket carrier,1,32,30 Solar\Parts\S11 Blanket carrier.scprt
+S10,S12,IMM string mat,16,512,30 Solar\Parts\S12 IMM string mat.scprt
+S10,S13,Collector foil,5,160,30 Solar\Parts\S13 Collector foil.scprt
+S10,S14,Deployable edge boom,2,64,30 Solar\Parts\S14 Deployable edge boom.scprt
+S20,S22,Hollow roll spindle,1,4,30 Solar\Parts\S22 Hollow roll spindle.scprt
+S20,S23,Root spar,1,4,30 Solar\Parts\S23 Root spar.scprt
+S20,S25,M8 shoulder fastener,4,16,30 Solar\Parts\S25 M8 shoulder fastener.scprt
+S20,S26,Flanged nutplate,4,16,30 Solar\Parts\S26 Flanged nutplate.scprt
+T00,T20,Folding radiator leaf,10,20,40 Thermal\T20 Folding radiator leaf.scasm
+T00,T15,Hinge pin,9,20,40 Thermal\Parts\T15 Hinge pin.scprt
+T10,T11,Condenser rail,1,40,40 Thermal\Parts\T11 Condenser rail.scprt
+T10,T12,Graphite fin,1,40,40 Thermal\Parts\T12 Graphite fin.scprt
+T10,T13,Flat heat pipe,16,640,40 Thermal\Parts\T13 Flat heat pipe.scprt
+T20,T10,Radiator half leaf,2,40,40 Thermal\T10 Radiator half leaf.scasm
+T20,T14,Hinge ear,7,148,40 Thermal\Parts\T14 Hinge ear.scprt
+T30,T21,Root transition,1,2,40 Thermal\Parts\T21 Root transition.scprt
+T30,T14,Hinge ear,4,148,40 Thermal\Parts\T14 Hinge ear.scprt
+T30,T15,Hinge pin,1,20,40 Thermal\Parts\T15 Hinge pin.scprt
+V200,B01,Compute bus,1,1,10 Structure\B01 Compute bus.scasm
+V200,S00,Solar wing,4,4,30 Solar\S00 Solar wing.scasm
+V200,T00,Radiator bank,2,2,40 Thermal\T00 Radiator bank.scasm

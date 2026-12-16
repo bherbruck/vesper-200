@@ -1,0 +1,14 @@
+﻿Line,kg,Basis
+Compute bus,714.081,Model plus effective densities
+Solar wing,609.884,Model plus effective densities
+Radiator bank,540.688,Model plus effective densities
+"Deployment drives, drums, end fittings and locks",150,Allowance only
+"Harness, connectors and optical jumpers",110,Allowance only
+"Manifold caps, hoses, isolation valves and wicks",95,Allowance only
+All working fluids and charge,165,Allowance only
+"Navigation, sensors, radios, desaturation and antennas",60,Allowance only
+"Fasteners, local reinforcements and coatings",70,Allowance only
+Vehicle separation and capture fittings,70,Allowance only
+Propellant and storage allowance,100,Allowance only
+Estimated wet,2684.653,Before reserve
+Unallocated,315.347,Ceiling less estimate

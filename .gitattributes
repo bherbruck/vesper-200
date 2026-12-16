@@ -1,0 +1,8 @@
+*.scprt binary
+*.scasm binary
+*.pdf binary
+*.png binary
+*.step -text
+*.csv text eol=crlf
+*.py text eol=lf
+*.md text eol=lf

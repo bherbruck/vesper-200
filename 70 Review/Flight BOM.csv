@@ -1,0 +1,50 @@
+﻿ID,Name,Qty,Unit kg,Extended kg,Material and fabrication assumptions,Native file
+B11,Deck panel,10,3.335261,33.35261,Honeycomb deck effective / CFRP sandwich with potted metallic inserts. Route and pot before match drilling.,10 Structure\Parts\B11 Deck panel.scprt
+B12,Potted insert,80,0.007247,0.57973,"Al 6061 stock / Turn, tap M6, pot flush. Simplified major diameter.",10 Structure\Parts\B12 Potted insert.scprt
+B13,Equipment deck,2,4.3616,8.7232,Honeycomb deck effective / Bond to longerons. Local hardpoints to be sized.,10 Structure\Parts\B13 Equipment deck.scprt
+B14,Longeron,2,17.04405,34.0881,CFRP laminate / Closed moulded beam. Drill from outboard side for load spreaders. Bond hardpoints.,10 Structure\Parts\B14 Longeron.scprt
+B15,End beam,2,5.20572,10.41144,CFRP laminate / Insulated box beam. Local hardpoints under thermal manifold.,10 Structure\Parts\B15 End beam.scprt
+B16,Drive backing ring,4,0.67896,2.71584,Al 6061 stock / Bond and shim inside longeron. Tap M8 at assembly. Simplified thread.,10 Structure\Parts\B16 Drive backing ring.scprt
+B17,Drive stud,16,0.016253,0.26004,A286 stock / M8 nominal socket cap screw. Torque and locking pending.,10 Structure\Parts\B17 Drive stud.scprt
+C11,Channel plate,20,2.653114,53.06228,Al 6061 stock / Mill from braze-compatible stock. R6 corners. Fifteen flow dividers. Braze to cover before final machining.,20 Compute\Parts\C11 Channel plate.scprt
+C12,Braze cover,20,1.292703,25.85406,Al 6061 stock / Vacuum braze to channel plate. Lap device lands. Ports under welded unions.,20 Compute\Parts\C12 Braze cover.scprt
+C13,Fluid union,40,0.035643,1.42571,"Al 6061 stock / Turn, weld to cover. Face seal interface pending supplier.",20 Compute\Parts\C13 Fluid union.scprt
+C14,M6 captive screw,80,0.007764,0.62111,A286 stock / Standard M6 outline. Into potted insert. No helical geometry.,20 Compute\Parts\C14 M6 captive screw.scprt
+C21,Inverted compute module,160,0.223693,35.79095,Compute module effective / Purchased direct-to-plate accelerator and memory assembly. Mechanical envelope only. Lid down.,20 Compute\Parts\C21 Inverted compute module.scprt
+C22,Retention bezel,160,0.04713,7.5408,Al 6061 stock / Waterjet and mill. Bonded bezel around interposer. Clamp details pending.,20 Compute\Parts\C22 Retention bezel.scprt
+C23,Fabric interposer,160,0.070114,11.21817,"PCB assembly effective / Routed multilayer HDI interposer, component keepouts pending.",20 Compute\Parts\C23 Fabric interposer.scprt
+C24,Optical bridge,160,0.030326,4.85222,Bridge module effective / Purchased mezzanine envelope including lid.,20 Compute\Parts\C24 Optical bridge.scprt
+C31,Power spine,20,0.702576,14.05152,"Power blade effective / Isolated local converter and power distribution blade, supplier envelope.",20 Compute\Parts\C31 Power spine.scprt
+C32,Fabric rail,40,0.336528,13.46112,"Fabric blade effective / Optical and electrical fabric rail, supplier envelope.",20 Compute\Parts\C32 Fabric rail.scprt
+C40,Coolant trunk,4,3.011901,12.0476,Al 6061 stock / Extruded rail. Machine face seal ports on 444 pitch. Ten matched lower ports.,20 Compute\Parts\C40 Coolant trunk.scprt
+C50,Debris hood,20,0.888864,17.77729,Al 6061 stock / Brake form sheet over die. Nominal bend shown with concentric radii. Adhesive tabs require detail.,20 Compute\Parts\C50 Debris hood.scprt
+C51,Shield stiffener,40,0.028604,1.14417,CFRP laminate / Bond unidirectional cap strips.,20 Compute\Parts\C51 Shield stiffener.scprt
+E11,Pump and exchanger,4,19.760762,79.04305,Heat exchanger effective / Supplier envelope for pump and isolated secondary circuit. Two per end. Trunk port stubs only.,50 Services\Parts\E11 Pump and exchanger.scprt
+E12,Terminal base,4,0.515503,2.06201,Al 6061 stock / Machined register. Raceway by vendor.,50 Services\Parts\E12 Terminal base.scprt
+E13,Optical head,4,2.658577,10.63431,"Optical head effective / Optical link terminal envelope. Internal steering, detector and baffle omitted.",50 Services\Parts\E13 Optical head.scprt
+E14,Aperture window,4,0.334674,1.3387,"Silica / Vendor optical surface, clear aperture model only.",50 Services\Parts\E14 Aperture window.scprt
+E15,Light trap,4,0.537439,2.14975,"Al 6061 stock / Black interior, external thermal wrap. Turn with matte bore.",50 Services\Parts\E15 Light trap.scprt
+E21,Battery module,4,25.093227,100.37291,"Li ion pack effective / Purchased pack envelope, four strings. Bosses and vents pending.",50 Services\Parts\E21 Battery module.scprt
+E22,Power conditioning unit,4,19.833395,79.33358,PCDU effective / Supplier case and connector keepout. Four 60 kW channels targeted.,50 Services\Parts\E22 Power conditioning unit.scprt
+E23,Pack strap,8,0.08545,0.6836,Al 6061 stock / Formed or bonded thermal strip. Terminations pending.,50 Services\Parts\E23 Pack strap.scprt
+E24,Momentum wheel,4,9.692799,38.7712,Wheel effective / Vendor interface envelope. Rotor and bearing geometry excluded.,50 Services\Parts\E24 Momentum wheel.scprt
+E25,Flight computer,2,10.764108,21.52822,Avionics effective / Rad tolerant command and navigation unit envelope.,50 Services\Parts\E25 Flight computer.scprt
+E26,Electric propulsion unit,2,32.037396,64.07479,Propulsion unit effective / Integrated dry propulsion module placeholder including feed system. Axis and plume study required.,50 Services\Parts\E26 Electric propulsion unit.scprt
+E27,Insulator ring,2,0.917997,1.83599,Ceramic liner / Ceramic interface outline.,50 Services\Parts\E27 Insulator ring.scprt
+E28,Canted wheel mount,4,2.058927,8.23571,Honeycomb deck effective / Bonded tapered sandwich hardpoint. Cant wheel axes thirty degrees from vehicle Z. Potted bosses pending.,50 Services\Parts\E28 Canted wheel mount.scprt
+S11,Blanket carrier,32,4.416768,141.33658,Polyimide composite / Laminated web section with reinforced edges. Continuous across bays.,30 Solar\Parts\S11 Blanket carrier.scprt
+S12,IMM string mat,512,0.613899,314.31629,Encapsulated IMM effective / Purchased flexible module target 390 g per square metre. Cell pattern inside module omitted.,30 Solar\Parts\S12 IMM string mat.scprt
+S13,Collector foil,160,0.027525,4.40402,Copper foil / Slit insulated Cu ribbon. Insulation omitted.,30 Solar\Parts\S13 Collector foil.scprt
+S14,Deployable edge boom,64,0.965952,61.82093,"CFRP laminate / Co-cured collapsible tubular boom. Section shown deployed, web length between splices.",30 Solar\Parts\S14 Deployable edge boom.scprt
+S21,Drive housing,4,2.868205,11.47282,Al 6061 stock / Turn and face. Four M8 clearance holes to side rail. Motor internals by supplier.,30 Solar\Parts\S21 Drive housing.scprt
+S22,Hollow roll spindle,4,1.886294,7.54518,Al 6061 stock / Turn from billet. Grind and coat bearing lands. Flange PCD 175.36.,30 Solar\Parts\S22 Hollow roll spindle.scprt
+S23,Root spar,4,17.478808,69.91523,"CFRP laminate / Two bladder moulded shells. Local metal inserts inboard, M8 pattern.",30 Solar\Parts\S23 Root spar.scprt
+S24,Tip batten,4,2.493504,9.97402,CFRP laminate / Pultrusion with protective wrap. Bond to boom end plugs.,30 Solar\Parts\S24 Tip batten.scprt
+S25,M8 shoulder fastener,16,0.016253,0.26004,"A286 stock / Procure socket head, nominal shank. Thread and drive detail simplified.",30 Solar\Parts\S25 M8 shoulder fastener.scprt
+S26,Flanged nutplate,16,0.019471,0.31154,Ti64 stock / Bond inside spar before closeout. Thread modelled at clearance.,30 Solar\Parts\S26 Flanged nutplate.scprt
+T11,Condenser rail,40,4.005366,160.21463,"Al 6061 stock / Multiport extrusion, cap at panel joints. Flex connections and internal porting pending.",40 Thermal\Parts\T11 Condenser rail.scprt
+T12,Graphite fin,40,4.898816,195.95264,Encapsulated graphite / Encapsulate pyrolytic graphite plies. White low absorptance coat both sides. No hinge loads through plies.,40 Thermal\Parts\T12 Graphite fin.scprt
+T13,Flat heat pipe,640,0.255937,163.79988,"Al 6061 stock / Extrude multiport flat pipe, wick and charge separately. Seal weld ends. Wick and closures omitted.",40 Thermal\Parts\T13 Flat heat pipe.scprt
+T14,Hinge ear,148,0.137619,20.36768,Al 6061 stock / Machine paired hinge leaves. Bond foot to reinforced header wall.,40 Thermal\Parts\T14 Hinge ear.scprt
+T15,Hinge pin,20,0.080804,1.61607,Ti64 stock / Ground pin. Retainer omitted.,40 Thermal\Parts\T15 Hinge pin.scprt
+T21,Root transition,2,1.152,2.304,Thermal transition effective / Interface package for hoses from exchanger to condenser. Connections pending.,40 Thermal\Parts\T21 Root transition.scprt
