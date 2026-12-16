@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vesper 200 — Orbital AI infrastructure</title>
-<meta name="description" content="Watch First Light, a 52-second launch concept film with an original stereo score. Explore the deployment, compute hardware and engineering estimates for a 200 kW orbital inference satellite. Native SolidCraft assemblies and scripts included.">
+<meta name="description" content="Watch First Light, a 52-second launch concept film with a new stereo score. Explore the deployment, compute hardware and engineering estimates for a 200 kW orbital inference satellite. Native SolidCraft assemblies and scripts included.">
 <meta name="theme-color" content="#050a13"><meta property="og:image" content="https://bherbruck.github.io/vesper-200/assets/share.jpg">
 <link rel="icon" href="mark.svg"><link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=light"><script src="app.js?v=light" defer></script>
+<link rel="stylesheet" href="style.css?v=orbit"><script src="app.js?v=light" defer></script>
 </head>
 <body id="top">
 <header><div class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">VESPER</a>
 <nav aria-label="Sections"><a href="#launch">Film</a><a href="#motion">Deployment</a><a href="#hardware">Hardware</a><a href="#performance">Performance</a><a href="#files">Files</a></nav>
-<a class="out" href="https://github.com/bherbruck/vesper-200">GitHub <span>↗</span></a></div></header>
+<div class="byline"><a class="creator" href="https://solidcraft.io/"><img src="assets/solidcraft.svg" width="30" height="30" alt=""><span>made with <strong>solidcraft</strong></span></a>
+<a class="out" href="https://github.com/bherbruck/vesper-200" aria-label="GitHub repository"><span class="repoText">GitHub</span><span aria-hidden="true">↗</span></a></div></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="intro"><div class="eyebrow"><i></i> Orbital AI infrastructure</div>
 <h1>Vesper <em>200</em></h1>
@@ -22,9 +23,9 @@
 <div class="stats"><dl class="wrap"><div><dt>Compute target</dt><dd>200 <small>kW</small></dd></div><div><dt>Wet mass limit</dt><dd>3,000 <small>kg</small></dd></div><div><dt>Solar span</dt><dd>80.02 <small>m</small></dd></div><div><dt>Radiator span</dt><dd>53.27 <small>m</small></dd></div></dl></div>
 <section id="launch" class="wrap block">
 <div class="eyebrow">Mission film &nbsp; / &nbsp; 00:52 &nbsp; · &nbsp; Stereo</div>
-<div class="premiereTitle"><h2>First Light</h2><a href="assets/first-light.mp3" download="Vesper 200 - First Light.mp3">Soundtrack ↓</a><a href="https://github.com/bherbruck/vesper-200/releases/download/first-light/Vesper-200-First-Light-4K.mp4">4K film ↓</a></div>
+<div class="premiereTitle"><h2>First Light</h2><a href="assets/first-light.mp3?v=orbit" download="Vesper 200 - First Light.mp3">Score ↓</a><a href="https://github.com/bherbruck/vesper-200/releases/download/first-light-higgsfield/Vesper-200-First-Light-4K.mp4">4K film ↓</a></div>
 <div class="cinema">
-<div class="screen"><video id="launchFilm" controls playsinline preload="metadata" poster="assets/first-light.webp" src="assets/first-light.mp4" aria-label="First Light. Launch and deployment concept film with music and effects."><track kind="captions" src="assets/first-light.vtt" srclang="en" label="English"></video></div>
+<div class="screen"><video id="launchFilm" controls playsinline preload="metadata" poster="assets/first-light.webp" src="assets/first-light.mp4?v=orbit" aria-label="First Light. Launch and deployment concept film with music and effects."><track kind="captions" src="assets/first-light.vtt?v=orbit" srclang="en" label="English"></video></div>
 <div class="scenes" aria-label="Film chapters">
 <button data-scene="0" aria-pressed="true"><b>00:00</b> On the pad</button>
 <button data-scene="5" aria-pressed="false"><b>00:05</b> Liftoff</button>
@@ -35,7 +36,7 @@
 <button data-scene="35" aria-pressed="false"><b>00:35</b> Solar wings</button>
 <button data-scene="46.5" aria-pressed="false"><b>00:46</b> First light</button>
 </div></div>
-<p class="filmCredit">Vesper rides to orbit with its solar blankets rolled and its radiators folded. The animation follows the spacecraft’s CAD geometry. The launcher, adapter and compressed flight sequence are illustrative. Music and effects were composed for the film.</p>
+<p class="filmCredit">Vesper rides to orbit with its solar blankets rolled and its radiators folded. The animation follows the spacecraft’s CAD geometry. The launcher, adapter and compressed flight sequence are illustrative. The score was generated with ElevenLabs Music v2.5 through Higgsfield. The orbital sounds are cinematic effects from the Epidemic Sound library, selected through Higgsfield.</p>
 </section>
 <section id="motion" class="wrap block">
 <div class="eyebrow">01 &nbsp;/&nbsp; Deployment</div>

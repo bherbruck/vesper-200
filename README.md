@@ -7,9 +7,9 @@
 
 ## First Light
 
-[Watch the launch film with sound](https://bherbruck.github.io/vesper-200/#launch) · [4K master](https://github.com/bherbruck/vesper-200/releases/download/first-light/Vesper-200-First-Light-4K.mp4) · [Animation and score source](92%20First%20Light/README.md)
+[Watch the launch film with sound](https://bherbruck.github.io/vesper-200/#launch) · [4K master](https://github.com/bherbruck/vesper-200/releases/download/first-light-higgsfield/Vesper-200-First-Light-4K.mp4) · [Animation and score source](92%20First%20Light/README.md)
 
-The film uses the stowed V203 model and follows Vesper through its deployment. The launch vehicle, adapter and flight sequence are illustrative.
+The Higgsfield edition pairs a new instrumental score with cinematic launch and deployment effects. The film uses the stowed V203 model and follows Vesper through its deployment. The launch vehicle, adapter and flight sequence are illustrative.
 
 ## Start with the axial design
 
@@ -71,4 +71,3 @@ python tools/exchange.py
 ```
 
 The first command also runs build.py. It stages the model histories and caches measurements in the local temporary directory Vesper200-review. Run one checkout at a time. Run review.py immediately after motion.py. The PDF and images are static revision snapshots and should be reissued after design changes. No remote server is required for the CAD assembly.
-
