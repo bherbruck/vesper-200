@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vesper 200 — Orbital AI infrastructure</title>
+<meta name="description" content="Explore the deployment, compute hardware and engineering estimates for a 200 kW orbital inference satellite. Native SolidCraft assemblies and scripts included.">
+<meta name="theme-color" content="#050a13"><meta property="og:image" content="https://bherbruck.github.io/vesper-200/assets/share.jpg">
+<link rel="icon" href="mark.svg"><link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body id="top">
+<header><div class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">VESPER</a>
+<nav aria-label="Sections"><a href="#motion">Deployment</a><a href="#hardware">Hardware</a><a href="#performance">Performance</a><a href="#files">Files</a></nav>
+<a class="out" href="https://github.com/bherbruck/vesper-200">GitHub <span>↗</span></a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="intro"><div class="eyebrow"><i></i> Orbital AI infrastructure</div>
+<h1>Vesper <em>200</em></h1>
+<p>A solar-powered data center in orbit. Four flexible wings power twenty inference sleds, with a target of 200 kW in sunlight.</p>
+<div class="actions"><a class="button" id="watch" href="#motion"><svg width="14" height="15" viewBox="0 0 14 16" aria-hidden="true"><path fill="currentColor" d="M1 1L13 8L1 15Z"/></svg> Watch deployment</a><a href="#performance">Specifications <span>↓</span></a></div>
+</div>
+<div class="credit">SolidCraft &nbsp;×&nbsp; GPT Astra</div></div></section>
+<div class="stats"><dl class="wrap"><div><dt>Compute target</dt><dd>200 <small>kW</small></dd></div><div><dt>Wet mass limit</dt><dd>3,000 <small>kg</small></dd></div><div><dt>Solar span</dt><dd>80.02 <small>m</small></dd></div><div><dt>Radiator span</dt><dd>53.27 <small>m</small></dd></div></dl></div>
+<section id="motion" class="wrap block">
+<div class="eyebrow">01 &nbsp;/&nbsp; Deployment</div>
+<div class="heading"><h2>From stowed to sunlit</h2><div class="switch"><button aria-pressed="true" data-file="deployment">Guided</button><button aria-pressed="false" data-file="4K">Single take</button></div></div>
+<div class="screen"><video id="film" controls muted playsinline preload="metadata" poster="assets/stowed.webp" src="assets/deployment.mp4" aria-label="Vesper deployment animation, silent. Sequence described below."></video></div>
+<div class="chapters">
+<button data-time="0" aria-pressed="true"><b>00:00</b> Packed</button><button data-time="3.2" aria-pressed="false"><b>00:03</b> End view</button><button data-time="4.6" aria-pressed="false"><b>00:04</b> Radiators</button><button data-time="13.5" aria-pressed="false"><b>00:13</b> Wings</button><button data-time="25.5" aria-pressed="false"><b>00:25</b> Deployed</button></div>
+<div class="pair"><div><h3>One connected spacecraft</h3><p>All four rolls and both folded radiator banks travel parallel to the 5.8 m central frame. The package measures 3.90 × 10.84 × 2.87 m. Its 4.34 m bounding diameter excludes launch restraints, the adapter and dynamic clearance.</p></div>
+<div><h3>Two movements</h3><p>Twenty hinged leaves open above and below the bus. The edge booms then extend all four blankets sideways. The design assumes onboard releases, synchronized drives and lock sensing. The film shows commanded motion at compressed time, with no crew or robot attaching parts.</p></div></div>
+<p class="note"><strong>Motion study</strong> &nbsp; SolidCraft found no intersections at <a href="https://github.com/bherbruck/vesper-200/blob/main/91%20Deployment/Deployment%20checks.csv">25 sampled positions</a>. The motion model simplifies the flexible wings. Actuation, launch retention, wiring and coolant jumpers still need design and testing.</p>
+</section>
+<section id="hardware" class="band"><div class="wrap block">
+<div class="eyebrow">02 &nbsp;/&nbsp; Hardware</div><h2>Inside the spacecraft</h2>
+<div class="explore"><div class="drawing"><span id="drawingId">C00 &nbsp; / &nbsp; Exploded view</span><img id="drawing" loading="lazy" src="assets/sled.webp" alt="Exploded CAD model of an inference sled"></div>
+<div class="choices">
+<button aria-expanded="true" data-view="sled" data-label="C00 / Exploded view"><b>C00</b>Inference sled</button><p>Each 10 kW sled carries eight accelerator envelopes, a power spine and optical fabric. Two rows of ten sleds provide 160 package positions.</p>
+<button aria-expanded="false" data-view="plate" data-label="C10 / Cold plate"><b>C10</b>Liquid cold plate</button><p>Sixteen parallel flow lanes sit under a 1.5 mm cover. A 15 K fluid rise would require about 0.185 kg/s per sled. Pressure drop and joint integrity need bench tests.</p>
+<button aria-expanded="false" data-view="knuckle" data-label="T14 / Hinge detail"><b>T14</b>Radiator hinge</button><p>Seven interleaved ears share a 10 mm pin at each hinge. Alternating offsets let ten 2.6 m leaves stack at each root. Flexible fluid connections remain open work.</p>
+<button aria-expanded="false" data-view="yoke" data-label="S20 / Wing root"><b>S20</b>Solar yoke</button><p>Each 5.4 m spar carries a blanket and two edge booms. The yoke holds neutral through rollout. The operating assembly gives the complete wing ±5° of trim.</p>
+</div></div>
+</div></section>
+<section class="wrap block" id="performance">
+<div class="eyebrow">03 &nbsp;/&nbsp; Performance</div><h2>Power and heat</h2>
+<p class="deck">With 18 kW for spacecraft services, the target bus load is 218 kW. Change the sunlight and radiator assumptions to see which limit the spacecraft reaches first.</p>
+<div class="calc">
+<div class="inputs">
+<label for="wings">Operating wings <output id="nw">4 of 4</output></label><input type="range" id="wings" min="1" max="4" value="4">
+<label for="temp">Mean fin temperature <output id="nt">335 K</output></label><input type="range" id="temp" min="310" max="360" value="335">
+<label for="flux">Absorbed heat flux <output id="nf">105 W/m²</output></label><input type="range" id="flux" min="65" max="165" step="5" value="105">
+<button id="reset">↺ &nbsp; Reset assumptions</button>
+</div>
+<div class="readouts" aria-live="polite">
+<div><div class="tag">Available DC power</div><div class="metric"><span id="power"></span> <small>kW</small></div><div id="powerMargin"></div></div>
+<div><div class="tag">Heat rejection</div><div class="metric"><span id="heat"></span> <small>kW</small></div><div id="heatMargin"></div></div>
+<div class="limit"><div class="tag">Supported compute load</div><div class="metric"><span id="load"></span> <small>kW</small></div><div id="reason"></div></div>
+</div></div>
+<details><summary>Calculation basis and limits</summary><div class="pair">
+<p>512 flexible mats cover 805.94 m². Multiply by 1.361 kW/m² insolation, 30% cell efficiency, 0.94 fill, 0.91 temperature factor, 0.89 retained output, 0.97 conversion and 0.996 incidence. Equal wing output is assumed in a sunlit dawn–dusk orbit. This estimate omits shadowing and eclipse operation.</p>
+<p>Two-sided radiating area is 532.48 m². Net flux is 0.90 × 0.84 × σT⁴ minus absorbed heat. Full operation requires rejection of 218 / 0.97 = 224.74 kW. The new orientation needs an orbital view-factor analysis. Fluid inventory, heat transport and chip junction temperatures remain unverified.</p>
+</div></details>
+<details open><summary>Wet mass estimate <span>2,713.24 kg</span></summary>
+<div class="bar" aria-label="63.1 percent modeled, 27.3 percent allowed, 9.6 percent unallocated"><i></i><i></i><i></i></div>
+<div class="legend"><span>CAD estimate <b>1,893.24 kg</b></span><span>Allowances <b>820 kg</b></span><span>Unallocated <b>286.76 kg</b></span></div>
+<p>The model uses effective densities for several assemblies. The estimate carries forward allowances for drives, fluids, propellant, harnesses and integration. A 16% increase in modeled mass would exceed the cap.</p></details>
+<details><summary>Operating limits and verification</summary><div class="pair"><p>The baseline assumes full compute in sunlight. Battery envelopes provide approximately 9.8 kWh usable under the stated assumptions, under three minutes at full load. Eclipse duration and reduced-power survival need orbital analysis.</p><p>The primary loop requires about 3.7 kg/s. Filling the radiator rails with a water-density liquid would exceed the fluid allocation. A low-inventory secondary loop, a vacuum-tested sled and a long-web deployment test are key feasibility gates.</p></div></details>
+</section>
+<section id="files" class="band"><div class="wrap block"><div class="eyebrow">04 &nbsp;/&nbsp; Project files</div>
+<h2>Explore the design</h2><div class="pair files"><div><p>Open V203 to play the deployment study, or V204 to inspect 2,818 solids in the operating assembly. Keep the downloaded folder structure intact.</p>
+<a class="button" download href="Vesper-200-CAD.zip">Download CAD <span>↓</span></a><p class="fine">SolidCraft 0.66.0 &nbsp; / &nbsp; SCASM · SCPRT · STEP</p></div>
+<div class="links"><a href="https://github.com/bherbruck/vesper-200/tree/main/91%20Deployment">Axial assemblies &amp; engineering notes <span>↗</span></a>
+<a href="https://github.com/bherbruck/vesper-200/blob/main/91%20Deployment/Mass%20estimate.csv">Mass estimate <span>↗</span></a>
+<a href="https://github.com/bherbruck/vesper-200/blob/main/70%20Review/Budget%20basis.md">Baseline assumptions &amp; sources <span>↗</span></a>
+<a href="https://github.com/bherbruck/vesper-200/tree/main/80%20STEP">14 STEP components <span>↗</span></a>
+<a href="https://raw.githubusercontent.com/bherbruck/vesper-200/main/91%20Deployment/Vesper%20200%20-%20Axial%204K.mp4">Continuous deployment in 4K <span>↗</span></a></div></div>
+</div></section>
+</main><footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">VESPER</a><p>Preliminary engineering concept. Fabrication and flight release pending verification.</p><a href="#top">Top ↑</a></footer></body></html>
