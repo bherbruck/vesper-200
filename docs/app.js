@@ -54,3 +54,24 @@ function estimate() {
 for (const input of all('input')) input.oninput = estimate
 $('#reset').onclick = () => { for (const i of all('input')) i.value = i.defaultValue; estimate() }
 estimate()
+
+const launch = $('#launchFilm')
+const scenes = all('[data-scene]')
+function playScene(time) {
+  film.pause()
+  launch.currentTime = time
+  launch.play().catch(() => {})
+}
+$('#premiere').onclick = event => {
+  event.preventDefault()
+  history.replaceState(null, '', '#launch')
+  launch.scrollIntoView({block:'center', behavior:'instant'})
+  playScene(0)
+}
+scenes.forEach(button => button.onclick = () => playScene(+button.dataset.scene))
+launch.ontimeupdate = () => {
+  const current = scenes.filter(b => +b.dataset.scene <= launch.currentTime + .02).pop()
+  scenes.forEach(b => b.setAttribute('aria-pressed', b === current))
+}
+launch.onplay = () => film.pause()
+film.onplay = () => launch.pause()

@@ -5,6 +5,12 @@
 
 ![Vesper 200, wings extended](docs/assets/share.jpg)
 
+## First Light
+
+[Watch the launch film with sound](https://bherbruck.github.io/vesper-200/#launch) · [4K master](https://github.com/bherbruck/vesper-200/releases/download/first-light/Vesper-200-First-Light-4K.mp4) · [Animation and score source](92%20First%20Light/README.md)
+
+The film uses the stowed V203 model and follows Vesper through its deployment. The launch vehicle, adapter and flight sequence are illustrative.
+
 ## Start with the axial design
 
 1. Open **[V203 Axial deployment.scasm](91%20Deployment/V203%20Axial%20deployment.scasm)**. Play **Stowed to operating geometry** from step 0 to 330 to open both radiator stacks and pay out all four solar blankets.

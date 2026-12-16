@@ -16,3 +16,28 @@ details,.links a{border-top:1px solid var(--line)}details:last-child,.links{bord
 @media(min-width:861px) and (max-width:1110px){.hero{background-size:100% auto;background-color:#030710}.hero .wrap{min-height:60vw}.intro p{font-size:16px}}
 @media(max-width:860px){.hero .wrap{padding-bottom:78vw}.hero{background-image:linear-gradient(#040913 calc(100% - 81vw),transparent calc(100% - 67vw)),url(assets/hero.webp)}}
 @media(max-width:540px){.hero .wrap{padding-bottom:84vw}}
+
+#launch{border-bottom:1px solid var(--line);padding-bottom:clamp(56px,6vw,90px)}
+.premiereTitle{display:flex;align-items:center;gap:25px;margin:15px 0 36px}
+.premiereTitle a{font-size:15px;color:var(--mint)}
+.premiereTitle a:hover{color:white}
+.premiereTitle h2{margin:0 auto 0 0}
+.cinema{display:grid;grid-template-columns:minmax(0,1fr) min(25%,290px);gap:3.5%;align-items:center}
+.scenes{display:grid;grid-template-rows:repeat(8,1fr);align-self:stretch}
+.scenes button{border-top:1px solid var(--line);display:flex;align-items:center;gap:16px;text-align:left;font-size:clamp(14px,1.25vw,18px)}
+.scenes button:last-child{border-bottom:1px solid var(--line)}
+.scenes b{font:var(--mono);color:var(--dim)}
+.scenes button[aria-pressed=true] b{color:var(--mint)}
+.scenes button[aria-pressed=true]:after{content:'';height:7px;width:7px;background:currentColor;border-radius:50%;margin-left:auto}
+.filmCredit{max-width:870px;font-size:15px;margin-top:26px}
+@media(max-width:960px){
+ .cinema{display:block}.scenes{margin-top:18px;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,1fr);column-gap:20px}
+ .scenes button{gap:9px;min-height:46px;font-size:14px}.scenes b{font-size:10px}
+ .scenes button:nth-last-child(2){border-bottom:1px solid var(--line)}
+ .scenes button[aria-pressed=true]:after{display:none}
+}
+@media(max-width:560px){
+ .premiereTitle{flex-wrap:wrap;gap:14px 24px;margin-bottom:24px}
+ .premiereTitle h2{width:100%}.premiereTitle a{font-size:14px}
+ .scenes button{font-size:12px;gap:7px}.scenes{column-gap:12px}.filmCredit{font-size:14px}
+}
