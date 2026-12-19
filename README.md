@@ -5,6 +5,10 @@
 
 ![Vesper 200, wings extended](docs/assets/share.jpg)
 
+## Open source
+
+The hardware design and editable CAD are licensed under [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt). The scripts and website code are licensed under [MIT](LICENSES/MIT.txt). See [licensing details](LICENSE.md) for scope and media exclusions.
+
 ## First Light
 
 [Watch the launch film with sound](https://bherbruck.github.io/vesper-200/#launch) · [4K master](https://github.com/bherbruck/vesper-200/releases/download/first-light-higgsfield/Vesper-200-First-Light-4K.mp4) · [Animation and score source](92%20First%20Light/README.md)
